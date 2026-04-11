@@ -1,0 +1,94 @@
+---
+import { decodeHTMLEntities } from "@/lib/utils";
+import { MoveRight } from "lucide-react";
+
+// Generate image list
+const images = Array.from({ length: 24 }, (_, i) => {
+  const num = 48098418 + i;
+  return `/projects/Group ${num}.png`;
+});
+
+const titles = [
+  "BigCash Gaming Ecosystem",
+  "AI Website",
+  "Web Poker UX Flow",
+  "Rocket skill Game",
+  "Big Sports",
+  "Networking Website",
+  "Admission Website",
+  "Tastometer Food App",
+  "Social Media Website",
+  "Ubique Clothing App",
+  "Casual Game Discovery",
+  "Poker App",
+  "Onboarding & KYC",
+  "Facebook Website",
+  "Game Icons",
+  "Store & Virtual Goods",
+  "Promotional Banners",
+  "Support CRM",
+  "Membership",
+  "Casual Games",
+  "Teen Patti Game",
+  "Mobile First Interactions",
+  "Hastprada Donation Website",
+  "RTR App"
+];
+---
+
+<section id="showcase" class="py-32 bg-background relative overflow-hidden">
+  <div class="container mx-auto px-4">
+    <div class="fade-in text-center mb-16">
+      <h2 class="text-3xl font-bold mb-4">Visual Design Showcase</h2>
+      <p class="text-muted-foreground max-w-2xl mx-auto">
+        A deep dive into high-fidelity interaction models and visual systems designed for high-engagement platforms.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      {images.map((img, index) => (
+        <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-border/40 bg-muted/20 hover:border-accent/40 transition-all duration-500 shadow-sm hover:shadow-2xl fade-in flex flex-col">
+          <div class="flex-1 overflow-hidden">
+            <img 
+              src={img} 
+              alt={titles[index] || "Project Showcase"} 
+              class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+              loading="lazy"
+            />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+            <h3 class="text-white font-bold text-lg mb-1 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              {titles[index] || "Case Study Snapshot"}
+            </h3>
+            <p class="text-white/60 text-[10px] uppercase tracking-widest font-bold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+              UI/UX Interaction Design
+            </p>
+            <div class="flex items-center gap-2 mt-4 text-white text-[10px] font-bold uppercase tracking-widest transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-100 opacity-0 group-hover:opacity-100">
+              View Case Study <MoveRight className="h-3 w-3 text-accent" />
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Stagger animation for grid items */
+  {images.map((_, i) => (
+    `.grid > div:nth-child(${i + 1}) { animation-delay: ${0.1 + (i % 8) * 0.1}s; }`
+  )).join('\n')}
+</style>

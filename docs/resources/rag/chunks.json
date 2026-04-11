@@ -1,0 +1,132 @@
+[
+  {
+    "id": "FAQs-tell-me-about-yourself-0",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "Tell me about yourself",
+    "content": "I am a Senior Product Designer and UX Manager with 6+ years of experience driving business impact through exceptional design. I specialize in UX strategy, design systems, and product thinking, primarily across fintech, gaming, and B2C platforms. Currently, I lead the end-to-end UX for mutual fund and retirement platforms at Bajaj Capital Ltd. I'm passionate about identifying user needs and translating them into scalable, high-conversion design solutions.",
+    "tokens": 67
+  },
+  {
+    "id": "FAQs-what-are-your-core-design-skills?-1",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "What are your core design skills?",
+    "content": "My expertise spans the entire design lifecycle:\n- **Strategy & Thinking**: UX Strategy, Product Thinking, Information Architecture, and Strategy workshops.\n- **Execution**: Visual Design, Design Systems, Wireframing & Prototyping, and creating detailed User Flows & Mockups.\n- **Validation**: User Research and Usability Testing to ensure data-driven outcomes.",
+    "tokens": 47
+  },
+  {
+    "id": "FAQs-what-tools-do-you-use?-2",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "What tools do you use?",
+    "content": "I am proficient in industry-standard design and technical tools:\n- **Design**: Figma, Adobe XD, Photoshop, Illustrator, and After Effects for motion design.\n- **Technical/Web**: Supabase and Netlify for building and deploying design-led prototypes and applications.\n- **AI Tools**: I leverage cutting-edge AI tools like Antigravity, Lovable & Stitch, Vibecode app, ChatGPT, and Gemini to accelerate my design workflow and stay ahead of the curve.",
+    "tokens": 64
+  },
+  {
+    "id": "FAQs-tell-me-about-your-experience-at-bajaj-capital-3",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "Tell me about your experience at Bajaj Capital",
+    "content": "As a UX Manager at Bajaj Capital Ltd, I lead the end-to-end UX design for their mutual fund and retirement platforms. My focus has been on improving task completion rates and reducing user drop-offs through rigorous user research and iterative design improvements.",
+    "tokens": 42
+  },
+  {
+    "id": "FAQs-tell-me-about-your-experience-at-witzeal-technologies-4",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "Tell me about your experience at Witzeal Technologies",
+    "content": "At Witzeal Technologies, I designed for various gaming products (like Poker and Callbreak). My designs helped boost user engagement by approximately 35% and improved new user conversion by about 20%.",
+    "tokens": 30
+  },
+  {
+    "id": "FAQs-what-is-your-approach-to-design-systems?-5",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "What is your approach to Design Systems?",
+    "content": "I believe in building scalable design systems that act as a single source of truth for both designers and developers. By implementing robust systems, I've successfully reduced delivery times by up to 30% while maintaining high visual consistency across platforms.",
+    "tokens": 40
+  },
+  {
+    "id": "FAQs-why-should-we-hire-you?-6",
+    "source": "FAQs",
+    "title": "FAQs",
+    "role": "",
+    "focus": "",
+    "heading": "Why should we hire you?",
+    "content": "You should hire me if you're looking for a designer who doesn't just make things look pretty, but understands the business impact of every pixel. With 6+ years of experience, a background in managing design teams, and a deep understanding of modern AI design tools, I bring a mix of strategic thinking and rapid execution that drives measurable results.",
+    "tokens": 59
+  },
+  {
+    "id": "career-journey-career-overview-7",
+    "source": "career-journey",
+    "title": "Career Journey",
+    "role": "",
+    "focus": "",
+    "heading": "Career Overview",
+    "content": "Senior Product Designer and UX Manager with over 6 years of experience. Proven track record of improving conversion, engagement, and usability through data-driven design and scalable design systems.",
+    "tokens": 28
+  },
+  {
+    "id": "career-journey-current-role:-ux-manager-@-bajaj-capital-ltd-8",
+    "source": "career-journey",
+    "title": "Career Journey",
+    "role": "",
+    "focus": "",
+    "heading": "Current Role: UX Manager @ Bajaj Capital Ltd",
+    "content": "**2023 - Present**\n\nLeading end-to-end UX design for mutual fund and retirement platforms.\n- Significantly improved task completion rates.\n- Reduced user drop-offs through research-backed UX improvements.\n- Managing design workflows and stakeholder alignment for fintech products.",
+    "tokens": 37
+  },
+  {
+    "id": "career-journey-previous-role:-product-designer-@-witzeal-technologies-9",
+    "source": "career-journey",
+    "title": "Career Journey",
+    "role": "",
+    "focus": "",
+    "heading": "Previous Role: Product Designer @ Witzeal Technologies",
+    "content": "**2020 - 2023**\n\nFocused on gaming products and B2C platforms.\n- Boosted engagement by ~35% across gaming platforms (Poker, Callbreak, etc.).\n- Improved new user conversion by ~20% through onboarding optimizations.\n- Developed interaction designs and visual systems for high-traffic mobile apps.",
+    "tokens": 42
+  },
+  {
+    "id": "career-journey-core-competencies-10",
+    "source": "career-journey",
+    "title": "Career Journey",
+    "role": "",
+    "focus": "",
+    "heading": "Core Competencies",
+    "content": "### Design Strategy\n- Product Thinking & UX Strategy\n- Information Architecture\n- User Research & Usability Testing\n\n### UI/UX Design\n- Visual Design & Design Systems\n- Wireframing & Interactive Prototyping\n- User Flows & High-Fidelity Mockups\n\n### Technical & AI Edge\n- Proficient in Figma, Adobe XD, and Creative Suite (Photoshop, Illustrator, After Effects).\n- Experience with web tools like Supabase and Netlify.\n- Skilled in leveraging AI tools: Antigravity, Lovable & Stitch, Vibecode, ChatGPT, and Gemini.",
+    "tokens": 79
+  },
+  {
+    "id": "project-portfolio-key-projects-11",
+    "source": "project-portfolio",
+    "title": "Project Portfolio",
+    "role": "",
+    "focus": "",
+    "heading": "Key Projects",
+    "content": "### Bajaj Capital Ltd - Mutual Fund & Retirement Platforms\n**Role: UX Manager & Design Lead**\n\nLed the end-to-end UX design for multi-asset platforms, focusing on simplifying complex financial products for retail investors.\n- **Impact**: Significant improvement in task completion rates and reduction in user drop-offs.\n- **Skills**: UX Strategy, Information Architecture, Usability Testing, Figma.\n- **Tech/AI**: Antigravity, Gemini.\n\n### Witzeal Technologies - Gaming Ecosystem (Poker, Callbreak, etc.)\n**Role: Product Designer**\n\nDesigned immersive and high-performing gaming interfaces for mobile and web platforms.\n- **Impact**: Boosted user engagement by ~35% and new user conversion by ~20%.\n- **Skills**: Visual Design, Interaction Design, Wireframing & Prototyping, Adobe After Effects.\n- **Tools**: Figma, Adobe XD.\n\n### Scalable Design Systems\n**Role: Design Lead**\n\nCreated and maintained a cross-platform design system to ensure visual consistency and speed up development.\n- **Impact**: Reduced delivery time by 30% for product releases.\n- **Skills**: Design Systems, UI Components, Documentation.",
+    "tokens": 151
+  },
+  {
+    "id": "project-portfolio-toolstack-summary-12",
+    "source": "project-portfolio",
+    "title": "Project Portfolio",
+    "role": "",
+    "focus": "",
+    "heading": "Toolstack Summary",
+    "content": "### Design & Prototyping\n- Figma\n- Adobe XD\n- Photoshop & Illustrator\n- After Effects (Motion Design)\n\n### Prototyping & AI Workflow\n- **AI Tools**: Antigravity, Lovable & Stitch, Vibecode app, ChatGPT & Gemini.\n- **Technical**: Supabase & Netlify.\n\n### Design Strategy\n- User Research & Mockups\n- User Flows & Wireframing\n- Product Thinking & UX Strategy",
+    "tokens": 59
+  }
+]
