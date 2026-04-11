@@ -58,8 +58,3 @@ Thumbs.db
 coverage/
 .nyc_output/
 
-# ===========================================
-# Embeddings (may contain sensitive data)
-# ===========================================
-public/embeddings.json
-docs/resources/rag/embeddings.json
