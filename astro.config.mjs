@@ -30,7 +30,7 @@ const copyEmbeddings = () => ({
 // https://astro.build/config
 export default defineConfig({
   site: 'https://rammehta.design',
-  output: 'server',
+  output: 'static',
   adapter: netlify(),
   integrations: [
     copyEmbeddings(),
