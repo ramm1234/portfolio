@@ -2,11 +2,48 @@
 import { decodeHTMLEntities } from "@/lib/utils";
 import { MoveRight } from "lucide-react";
 
-// Generate image list
-const images = Array.from({ length: 24 }, (_, i) => {
-  const num = 48098418 + i;
-  return `/projects/Group ${num}.png`;
-});
+// Generate showcase list from the project images, excluding removed items
+const excludedGroups = new Set([48098425, 48098437, 48098441]); // Tastometer Food App, Casual Games, RTR App
+
+const mfFlowUrl = "https://www.figma.com/design/tJldNNt85stHjvC8yp8QuN/MF-New-Flow?node-id=1251-7072&t=Mz8LSvvNuq25jBjw-1";
+
+const showcaseLinks: Record<string, string> = {
+  "BigCash Gaming Ecosystem": "https://www.figma.com/design/ly1EmgPr0zo7zlhA2m2qEO/Newtheme?m=auto&t=Z1o9RNxYr1brQaOo-6",
+  "AI Website": "https://www.figma.com/design/Os3VhRV4cRzu0dWhrAl1mr/Ai_website?node-id=0-1&t=hOUhKerNf3qIxMDQ-1",
+  "Web Poker UX Flow": "https://www.figma.com/design/v27e9kf02gXKFgVM0GqiT7/Web_poker?node-id=0-1&t=6TUlRhkhD4X6tY6S-1",
+  "Rocket skill Game": "https://www.figma.com/design/Ei6i7z1eOK26LMpWBIbnr3/Rocket-skill?node-id=78-41981&t=HFjiZyNF5KBInJCm-1",
+  "Admission Website": "https://www.figma.com/design/pYZaSwOiYbxtb50Qn43HJT/startup?node-id=0-1&t=ilbtZPOd5h21u8qI-1",
+  "Poker App": "https://www.figma.com/design/RxXSg1K5IYIjENL49eplpJ/poker_final?node-id=0-1&t=CfpPDYWyHHzA4Wmc-1",
+  "Onboarding & KYC": "https://www.figma.com/design/08fs97vVcAyn4MwHISuFtD/kycnewuser?node-id=108-28548&t=t1RxetCUkw8lE3s7-1",
+  "Support CRM": "https://www.figma.com/design/J4SdVq8CcqZYrdTcZ2T3sb/crm_flow?m=auto&t=HaNOZ5LFgLllsKSn-6",
+  "Membership": "https://www.figma.com/design/1Fl3ml2griDONUm8ypqHyc/membership-expire?m=auto&t=Nmb7kwgCTUTaaliv-6",
+  "Teen Patti Game": "https://www.figma.com/proto/JfbnLmpXuJSDjnfgenhq9j?node-id=0-1&t=HaNOZ5LFgLllsKSn-6",
+  "Hastprada Donation Website": "https://www.figma.com/design/e3QdNvb9NjYwvm6HSpzJjR/hastaprada?node-id=0-1&t=RCSQ9XLIjtVAEvbT-1",
+};
+
+const showcaseThumbs: Record<string, string> = {
+  "BigCash Gaming Ecosystem": "/images/showcase/bigcash.webp",
+  "AI Website": "/images/showcase/ai-website.webp",
+  "Web Poker UX Flow": "/images/showcase/web-poker.webp",
+  "Rocket skill Game": "/images/showcase/rocket-skill.webp",
+  "Big Sports": "/images/showcase/big-sports.webp",
+  "Networking Website": "/images/showcase/networking-website.webp",
+  "Admission Website": "/images/showcase/admission-website.webp",
+  "Social Media Website": "/images/showcase/social-media-website.webp",
+  "Ubique Clothing App": "/images/showcase/ubique-clothing.webp",
+  "Casual Game Discovery": "/images/showcase/casual-game-discovery.webp",
+  "Poker App": "/images/showcase/poker-app.webp",
+  "Onboarding & KYC": "/images/showcase/onboarding-kyc.webp",
+  "Facebook Website": "/images/showcase/facebook-website.webp",
+  "Game Icons": "/images/showcase/game-icons.webp",
+  "Store & Virtual Goods": "/images/showcase/store-virtual-goods.webp",
+  "Promotional Banners": "/images/showcase/promotional-banners.webp",
+  "Support CRM": "/images/showcase/support-crm.webp",
+  "Membership": "/images/showcase/membership.webp",
+  "Teen Patti Game": "/images/showcase/teen-patti.webp",
+  "Mobile First Interactions": "/images/showcase/mobile-first.webp",
+  "Hastprada Donation Website": "/images/showcase/hastprada-donation.webp",
+};
 
 const titles = [
   "BigCash Gaming Ecosystem",
@@ -34,6 +71,43 @@ const titles = [
   "Hastprada Donation Website",
   "RTR App"
 ];
+
+interface ShowcaseItem {
+  image: string;
+  title: string;
+  subtitle?: string;
+  href?: string;
+}
+
+const showcaseItems: ShowcaseItem[] = [
+  ...Array.from({ length: 24 }, (_, i) => {
+    const num = 48098418 + i;
+    const title = titles[i] || "Case Study Snapshot";
+    return {
+      image: showcaseThumbs[title] || `/projects/Group ${num}.png`,
+      title,
+      href: showcaseLinks[title],
+    };
+  }).filter((_, i) => !excludedGroups.has(48098418 + i)),
+  {
+    image: "/images/showcase/game-ui.webp",
+    title: "Game UI",
+    subtitle: "Gaming · UI Design Collection",
+    href: "https://www.figma.com/design/cN5k0uNaKkHlvWkAnP0jjP/PortFolio-2026?node-id=7-38&t=VJc8tCu5rwrvo2VP-1",
+  },
+  {
+    image: "/images/showcase/win-prediction-ipl.webp",
+    title: "Win Prediction in IPL",
+    subtitle: "Gaming · Cricket Prediction",
+    href: "https://www.figma.com/design/fPV64jfyWG7lNQcxOselPh/FAV-WIN?node-id=0-1&t=F9KW803AAOk3Mn7l-1",
+  },
+  {
+    image: "/images/showcase/mf-new-flow.webp",
+    title: "MF New Flow",
+    subtitle: "Mutual Fund · Onboarding & Readiness",
+    href: mfFlowUrl,
+  },
+];
 ---
 
 <section id="showcase" class="py-32 bg-background relative overflow-hidden">
@@ -46,32 +120,39 @@ const titles = [
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-      {images.map((img, index) => (
-        <div 
-          class="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-border/40 bg-muted/20 hover:border-accent/40 transition-all duration-500 shadow-sm hover:shadow-2xl fade-in flex flex-col"
-          style={`animation-delay: ${0.1 + (index % 8) * 0.1}s;`}
-        >
-          <div class="flex-1 overflow-hidden">
-            <img 
-              src={img} 
-              alt={titles[index] || "Project Showcase"} 
-              class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
-              loading="lazy"
-            />
-          </div>
-          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-            <h3 class="text-white font-bold text-lg mb-1 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-              {titles[index] || "Case Study Snapshot"}
-            </h3>
-            <p class="text-white/60 text-[10px] uppercase tracking-widest font-bold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
-              UI/UX Interaction Design
-            </p>
-            <div class="flex items-center gap-2 mt-4 text-white text-[10px] font-bold uppercase tracking-widest transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-100 opacity-0 group-hover:opacity-100">
-              View Case Study <MoveRight className="h-3 w-3 text-accent" />
+      {showcaseItems.map((item, index) => {
+        const Card = item.href ? "a" : "div";
+        return (
+          <Card
+            href={item.href}
+            target={item.href ? "_blank" : undefined}
+            rel={item.href ? "noopener noreferrer" : undefined}
+            aria-label={item.href ? `${item.title} — open design in a new tab` : undefined}
+            class={`group relative aspect-[4/3] rounded-2xl overflow-hidden border border-border/40 bg-muted/20 hover:border-accent/40 transition-all duration-500 shadow-sm hover:shadow-2xl fade-in flex flex-col ${item.href ? "cursor-pointer" : ""}`}
+            style={`animation-delay: ${0.1 + (index % 8) * 0.1}s;`}
+          >
+            <div class="flex-1 overflow-hidden">
+              <img 
+                src={item.image} 
+                alt={item.title} 
+                class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+                loading="lazy"
+              />
             </div>
-          </div>
-        </div>
-      ))}
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+              <h3 class="text-white font-bold text-lg mb-1 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                {item.title}
+              </h3>
+              <p class="text-white/60 text-[10px] uppercase tracking-widest font-bold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                {item.subtitle || "UI/UX Interaction Design"}
+              </p>
+              <div class="flex items-center gap-2 mt-4 text-white text-[10px] font-bold uppercase tracking-widest transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-100 opacity-0 group-hover:opacity-100">
+                {item.href ? "View Design on Figma" : "View Case Study"} <MoveRight className="h-3 w-3 text-accent" />
+              </div>
+            </div>
+          </Card>
+        );
+      })}
     </div>
   </div>
 </section>
